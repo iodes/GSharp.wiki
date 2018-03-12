@@ -1,5 +1,5 @@
 * [Home](Home)
-	* [Components](Components)
+	* Components
 		* [Base](Components-Base)
 		* [Bootstrap](Components-Bootstrap)
 		* [Compile](Components-Compile)
