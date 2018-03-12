@@ -1,7 +1,0 @@
-* [GSharp.Base](Components-Base)
-* [GSharp.Bootstrap](Components-Bootstrap)
-* [GSharp.Compile](Components-Compile)
-* [GSharp.Compressor](Components-Compressor)
-* [GSharp.Extension](Components-Extension)
-* [GSharp.Graphic](Components-Graphic)
-* [GSharp.Manager](Components-Manager)
