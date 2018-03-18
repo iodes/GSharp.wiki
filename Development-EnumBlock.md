@@ -1,5 +1,4 @@
 ## 열거형 형태 블록
-
 ```csharp
 [GCommand("모션 열거형")]
 public enum GL2DMotion
