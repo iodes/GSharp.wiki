@@ -1,5 +1,4 @@
 ## 속성 형태 블록
-
 ```csharp
 [GCommand("제목 태그")]
 public static string TagTitle
