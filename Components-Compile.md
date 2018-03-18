@@ -42,4 +42,4 @@ if (!result.IsSuccess)
     }
 }
 ```
-컴파일러의 Build함수는 컴파일 결과를 포함한 CompilerResults를 반환합니다. 본 클래스의 IsSuccess속성은 컴파일의 성공 여부를 나타내며 Results 속성을 통해 자세한 오류 및 경고를 확인할 수 있습니다.
+빌드 함수는 컴파일 결과를 포함한 CompilerResults를 반환합니다. IsSuccess속성은 컴파일의 성공 여부를 나타내며 Results 속성을 통해 자세한 오류 및 경고를 확인할 수 있습니다.
