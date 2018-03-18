@@ -15,6 +15,8 @@
 		* [Event Block](Development-EventBlock)
 		* [Multilingual Support](Development-Multilingual)
 		* [Graphic Control](Development-GraphicControl)
+		* [Module Config File](Development-PublishConfig)
+		* [Module Builder](Development-PublishBuilder)
 	* [Quick Start Guide](QuickStart)
 		* [Create Sample Studio](QuickStart-SampleStudio)
 		* [Create Custom Block](QuickStart-CustomBlock)
