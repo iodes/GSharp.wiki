@@ -13,8 +13,6 @@
 ### 확장 그래픽 컨트롤의 개발
 * [사용자 정의 그래픽 컨트롤](Development-GraphicControl)
 
-## 모듈 구성 및 배포
-완성된 모듈은 모듈 배포 도구를 사용하여 최종 모듈을 생성하고 배포할 수 있습니다. 모듈 파일의 구조 및 배포 도구의 사용 방법은 다음의 문서를 참고하실 수 있습니다.
-
+### 모듈 구성 및 배포
 * [모듈 구성 파일](Development-PublishConfig)
 * [배포 도구 사용법](Development-PublishBuilder)
