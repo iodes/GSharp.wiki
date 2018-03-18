@@ -16,6 +16,5 @@
 		* [Multilingual Support](Development-Multilingual)
 		* [Graphic Control](Development-GraphicControl)
 	* [Quick Start Guide](QuickStart)
-		* [Create Block Studio](QuickStart-Studio)
+		* [Create Sample Studio](QuickStart-SampleStudio)
 		* [Create Custom Block](QuickStart-CustomBlock)
-		* [Create Graphic Control](QuickStart-GraphicControl)
