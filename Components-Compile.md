@@ -25,3 +25,8 @@ compiler.Build(@"C:\MyProgram.exe", compilerConfig);
 compiler.LoadReference(@"C:\MyModule.dll")
 ```
 위와 같은 방법으로 외부 참조를 추가할 수 있습니다. 일반적으로 확장 모듈을 사용하는 경우 성공적으로 컴파일하기 위해서는 해당 모듈을 참조로 추가해야합니다. 본 함수를 통해 참조를 추가하는 경우 종속된 외부 참조는 어셈블리 분석기를 통해 자동으로 추가가 이루어지기 때문에 별도로 참조 목록에 추가할 필요가 없습니다.
+
+```csharp
+compiler.LoadDependencies(@"C:\MyModule\Dependencies")
+```
+또한 위와 같은 방법으로 관리되지 않는 참조를 컴파일시에 자동으로 복사할 수 있도록 추가할 수 있습니다. 일반적으로 이미지 또는 오디오 데이터나 어셈블리 데이터가 여기에 해당됩니다.
