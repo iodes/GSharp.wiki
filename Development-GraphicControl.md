@@ -1,9 +1,9 @@
 ## 그래픽 컨트롤 개발
 ```xaml
 <gsharp:GView x:Class="GSharp.Modules.Control.GButton"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:gsharp="clr-namespace:GSharp.Extension.Abstracts;assembly=GSharp.Extension">
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:gsharp="clr-namespace:GSharp.Extension.Abstracts;assembly=GSharp.Extension">
 
     <Button x:Name="buttonContent" Content="버튼"/>
 </gsharp:GView>
