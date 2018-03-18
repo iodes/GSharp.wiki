@@ -12,5 +12,5 @@
 		* [Property Block](Development-PropertyBlock)
 		* [Enum Block](Development-EnumBlock)
 		* [Event Block](Development-EventBlock)
-		* [Multilingual Support](Development-MultilingualSupport)
+		* [Multilingual Support](Development-Multilingual)
 		* [Graphic Control](Development-GraphicControl)
