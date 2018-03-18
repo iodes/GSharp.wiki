@@ -29,4 +29,17 @@ compiler.LoadReference(@"C:\MyModule.dll")
 ```csharp
 compiler.LoadDependencies(@"C:\MyModule\Dependencies")
 ```
-또한 위와 같은 방법으로 관리되지 않는 참조를 컴파일시에 자동으로 복사할 수 있도록 추가할 수 있습니다. 일반적으로 이미지 또는 오디오 데이터나 어셈블리 데이터가 여기에 해당됩니다.
+또한 위와 같은 방법으로 관리되지 않는 참조를 컴파일시에 자동으로 복사할 수 있도록 추가할 수 있습니다. 일반적으로 이미지 또는 오디오등의 데이터가 여기에 해당됩니다.
+
+## 컴파일 결과 확인
+```csharp
+var result = compiler.Build(@"C:\MyProgram.exe", compilerConfig);
+if (!result.IsSuccess)
+{
+    foreach (var error in result.Results.Errors)
+    {
+        Console.WriteLine(error);
+    }
+}
+```
+컴파일러의 Build함수는 컴파일 결과를 포함한 CompilerResults를 반환합니다. 본 클래스의 IsSuccess속성은 컴파일의 성공 여부를 나타내며 Results 속성을 통해 자세한 오류 및 경고를 확인할 수 있습니다.
