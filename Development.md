@@ -8,7 +8,7 @@
 * [속성 형태 블록](Development-PropertyBlock)
 * [열거형 형태 블록](Development-EnumBlock)
 * [이벤트 형태 블록](Development-EventBlock)
-* [블록의 다국어 지원](Development-MultilingualSupport)
+* [블록의 다국어 지원](Development-Multilingual)
 
 ### 확장 그래픽 컨트롤의 개발
 * [사용자 정의 그래픽 컨트롤](Development-GraphicControl)
