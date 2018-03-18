@@ -1,5 +1,4 @@
 ## 기본 형태 블록
-
 ```csharp
 public class GFile : GModule
 {
