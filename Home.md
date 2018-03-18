@@ -1,3 +1,5 @@
+![Studio](https://user-images.githubusercontent.com/1563800/37569843-59fcd3f4-2b2b-11e8-8442-a8c884af63cc.png)
+
 GSharp 사용 가이드 페이지에 오신것을 환영합니다.  
 본 페이지에서는 라이브러리를 사용하는 방법을 소개합니다.
 
