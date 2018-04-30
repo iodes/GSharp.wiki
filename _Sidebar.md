@@ -8,6 +8,7 @@
 		* [Extension](Components-Extension)
 		* [Graphic](Components-Graphic)
 		* [Manager](Components-Manager)
+		* [Packager](Components-Packager)
 	* [Development](Development)
 		* [Basic Block](Development-BasicBlock)
 		* [Property Block](Development-PropertyBlock)
