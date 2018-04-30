@@ -43,4 +43,4 @@ using (var package = loader.Load(@"C:\Package.pak"))
    package.Install(@"C:\Target");
 }
 ```
-위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 Datas 컬렉션에는 IPackageData 항목을 가지고 있으며 폴더라면 PackageDirectory 타입을, 파일이라면 PackageFile 타입을 구현하고 있습니다. 만약 패키지의 전체 내용을 열거할 필요성이 있는 경우 PackageDirectory 객체의 Children 컬렉션을 반복적으로 열거하는식으로 구현할 수 있습니다.
+위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. Datas 컬렉션의 아이템은 IPackageData 을 구현하고 있으며 폴더라면 PackageDirectory 타입, 파일이라면 PackageFile 타입입니다. 만약 패키지의 전체 내용을 열거할 필요성이 있는 경우 PackageDirectory 객체의 Children 컬렉션을 반복적으로 열거하는식으로 기능을 구현할 수 있습니다.
