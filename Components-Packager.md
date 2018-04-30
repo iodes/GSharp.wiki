@@ -36,7 +36,17 @@ using (var package = loader.Load(@"C:\Package.pak"))
    // 패키지 탐색
    foreach (var data in package.Datas)
    {
-      Console.WriteLine(data.Name);
+      // 디렉터리 탐색
+      if (data is PackageDirectory dir)
+      {
+         Console.WriteLine(dir.Children.Count);
+      }
+
+      // 파일 탐색
+      if (data is PackageFile file)
+      {
+         Console.WriteLine(file.Name);
+      }
    }
 
    // 패키지 설치
