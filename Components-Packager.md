@@ -26,7 +26,7 @@ builder.Add(new PackageFile("Stream.dat", fileStream));
 // 패키지 생성
 builder.Create(@"C:\Package.pak");
 ```
-위와 같은 방법으로 새로운 패키지를 생성할 수 있습니다. 추가된 객체는 Datas 컬렉션에 추가되며 일반적으로 Add 함수와 함께 추가할 파일 또는 폴더의 경로를 입력합니다. 만약 폴더 내부의 내용이 아닌 폴더 자체를 패키지에 추가하고 싶은 경우 PackageDirectory 객체를 생성하여 컬렉션에 추가할 수 있습니다. 만약 패키지 생성 전에 추가한 객체를 제거하고 싶은 경우 Remove 함수를 통해 원하는 객체를 제거할 수 있습니다.
+위와 같은 방법으로 새로운 패키지를 생성할 수 있습니다. 추가된 객체는 Datas 컬렉션에 추가되며 일반적으로 Add 함수와 함께 추가할 파일 또는 폴더의 경로를 입력합니다. 만약 폴더 내부의 내용이 아닌 폴더 자체를 패키지에 추가하고 싶은 경우 PackageDirectory를 생성하여 컬렉션에 추가할 수 있습니다. 만약 패키지 생성 전에 추가한 객체를 제거하고 싶은 경우 Remove 함수를 통해 원하는 객체를 제거할 수 있습니다.
 
 ## 패키지 탐색 방법
 ```csharp
@@ -53,4 +53,4 @@ using (var package = loader.Load(@"C:\Package.pak"))
    package.Install(@"C:\Target");
 }
 ```
-위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 데이터는 IPackageData를 구현하고 있으며 폴더는 PackageDirectory 타입, 파일은 PackageFile 타입입니다.
+위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 데이터는 IPackageData를 구현하고 있으며 폴더는 PackageDirectory 타입, 파일은 PackageFile 타입입니다. 특정 폴더의 하위 내용을 탐색이 필요한 경우 PackageDirectory의 Children 컬렉션을 열거하여 구현할 수 있습니다.
