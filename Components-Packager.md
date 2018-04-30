@@ -53,4 +53,4 @@ using (var package = loader.Load(@"C:\Package.pak"))
    package.Install(@"C:\Target");
 }
 ```
-위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 데이터는 IPackageData를 구현하고 있으며 폴더는 PackageDirectory 타입, 파일은 PackageFile 타입입니다. 특정 폴더의 탐색이 필요한 경우 PackageDirectory의 Children 컬렉션을 열거하여 구현할 수 있습니다.
+위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 데이터는 IPackageData를 구현하고 있으며 폴더는 PackageDirectory 타입, 파일은 PackageFile 타입입니다. 특정 폴더의 하위 내용이 필요한 경우 PackageDirectory의 Children 컬렉션을 열거하여 탐색할 수 있습니다.
