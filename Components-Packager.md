@@ -54,3 +54,13 @@ using (var package = loader.Load(@"C:\Package.pak"))
 }
 ```
 위와 같은 방법으로 패키지 내용을 탐색하고 설치할 수 있습니다. 패키지의 데이터는 IPackageData를 구현하고 있으며 폴더는 PackageDirectory 타입, 파일은 PackageFile 타입입니다. 특정 폴더의 하위 내용이 필요한 경우 PackageDirectory의 Children 컬렉션을 열거하여 탐색할 수 있습니다.
+
+## 선택적 파일 추출
+```csharp
+var loader = new PackageLoader();
+using (var package = loader.Load(@"C:\Package.pak"))
+{
+   package.Datas[0].Extract(@"C:\Target");
+}
+```
+만약 필요한 경우, 패키지 탐색 방법을 참고하여 원하는 데이터를 탐색 후 해당 데이터만 추출하는 것 또한 가능합니다.
