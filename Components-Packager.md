@@ -6,9 +6,9 @@
 // 패키지 빌더 생성
 var builder = new PackageBuilder
 {
-	Title = "Sample Package",
-	Author = "Sample Package Author",
-	Version = "1.0.0.0"
+   Title = "Sample Package",
+   Author = "Sample Package Author",
+   Version = "1.0.0.0"
 };
 
 // 파일 추가
@@ -27,3 +27,19 @@ builder.Add(new PackageFile("Stream.dat", fileStream));
 builder.Create(@"C:\Package.pak");
 ```
 위와 같은 방법으로 새로운 패키지를 생성할 수 있습니다. 추가된 객체는 Datas 컬렉션에 추가되며 일반적으로 Add 함수와 함께 추가할 파일 또는 폴더의 경로를 입력합니다. 만약 폴더 내부의 내용이 아닌 폴더 자체를 패키지에 추가하고 싶은 경우 PackageDirectory객체를 생성하여 컬렉션에 추가할 수 있습니다. 만약, 패키지 생성 전에 추가한 객체를 제거하고 싶은 경우 Remove 함수를 통해 원하는 객체를 제거할 수 있습니다.
+
+## 패키지 탐색 방법
+```csharp
+var loader = new PackageLoader();
+using (var package = loader.Load(@"C:\Package.pak"))
+{
+   // 패키지 탐색
+   foreach (var data in package.Datas)
+   {
+      Console.WriteLine(data.Name);
+   }
+
+   // 패키지 설치
+   package.Install(@"C:\Target");
+}
+```
