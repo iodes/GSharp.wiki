@@ -1,23 +1,20 @@
-### [[IAlbum]]
-앨범에 대한 이름 및 커버 이미지등의 정보를 제공하는 모델입니다.  
-본 모델에는 해당 앨범에 대한 [[IMusic]] 컬렉션이 포함되어 있습니다.
+### [GSharp.Base](Components-Base)
+객체화된 형태로 로직을 작성할 수 있는 코어 라이브러리 입니다.
 
-### [[IArtist]]
-음악가에 대한 이름등의 그룹 정보를 제공하는 모델입니다.  
-본 모델에는 해당 음악가에 대한 [[IMusic]] 컬렉션이 포함되어 있습니다.
+### [GSharp.Bootstrap](Components-Bootstrap)
+프레임워크를 사용하여 설계된 로직의 실행 환경을 제공하는 라이브러리 입니다.
 
-### [[IGenre]]
-음악 장르에 대한 이름등의 그룹 정보를 제공하는 모델입니다.  
-본 모델에는 해당 장르에 대한 [[IMusic]] 컬렉션이 포함되어 있습니다.
+### [GSharp.Compile](Components-Compile)
+설계된 로직의 컴파일을 수행하는 라이브러리 입니다.
 
-### [[IGroup]]
-음악에 대한 그룹 기능과 이름등의 정보를 제공하는 모델입니다.  
-[[IArtist]], [[IGenre]] 등의 모델은 본 모델을 상속하고 있습니다.
+### [GSharp.Compressor](Components-Compressor)
+생성된 실행 파일의 압축 및 압축 해제를 수행하는 라이브러리 입니다.
 
-### [[IMusic]]
-음악에 대한 제목, 경로등의 태그 정보를 제공하는 모델입니다.  
-[[IAlbum]], [[IArtist]], [[IGenre]] 등의 모델을 포함하고 있습니다.
+### [GSharp.Extension](Components-Extension)
+프레임워크의 모듈 개발을 지원하는 라이브러리 입니다.
 
-### [[IPlaylist]]
-재생목록에 대한 이름, 순서, 제어 함수등을 제공하는 모델입니다.  
-본 모델에는 목록에 대한 [[IMusic]] 컬렉션이 포함되어 있습니다.
+### [GSharp.Graphic](Components-Graphic)
+블럭 코딩 그래픽 컨트롤을 제공하는 라이브러리 입니다.
+
+### [GSharp.Manager](Components-Manager)
+프레임워크 모듈 관리를 지원하는 라이브러리 입니다.
